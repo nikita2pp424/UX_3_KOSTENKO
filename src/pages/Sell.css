@@ -1,0 +1,4 @@
+.SellWrapper {
+  max-height: 100vh;
+  overflow-y: auto; /* позволяет скроллить вертикально */
+}

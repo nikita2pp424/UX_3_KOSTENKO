@@ -1,0 +1,20 @@
+.DetailWrapper {
+  width: 100%;
+  height: 100vh; /* чтобы экран занимал весь видимый экран */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* или auto если нужна прокрутка */
+}
+
+.ScreenContainer {
+  position: relative; /* важное! чтобы Hotspot позиционировался относительно картинки */
+  width: 100%;
+  max-width: 800px; /* ограничение ширины картинки */
+}
+
+.ScreenContainer img {
+  width: 100%;
+  height: auto;
+  display: block;
+}

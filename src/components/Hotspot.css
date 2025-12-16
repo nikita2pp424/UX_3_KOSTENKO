@@ -1,0 +1,6 @@
+.Hotspot {
+  position: absolute;
+  background-color: rgba(255,0,0,0.3); /* красный с прозрачностью */
+  border: 1px solid red;
+  cursor: pointer;
+}

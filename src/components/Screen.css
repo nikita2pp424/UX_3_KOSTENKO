@@ -1,0 +1,15 @@
+.ScreenWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 500px; /* уменьшили */
+  margin: auto;
+}
+.ScreenWrapper img {
+  width: 100%;
+  display: block;
+}
+@media (max-width: 480px) {
+  .ScreenWrapper {
+    max-width: 100%; /* подстраивается под экран телефона */
+  }
+}
